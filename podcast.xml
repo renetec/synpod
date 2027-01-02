@@ -17,6 +17,14 @@
     </image>
     <!-- EPISODES -->
     <item>
+      <title>Briefing syndical — samedi 2 janvier 2027</title>
+      <description># Briefing syndical québécois — Samedi 2 janvier 2027</description>
+      <pubDate>Sat, 02 Jan 2027 04:00:00 -0400</pubDate>
+      <enclosure url="https://renetec.github.io/synpod/episodes/briefing-2027-01-02.mp3" length="5767131" type="audio/mpeg"/>
+      <guid isPermaLink="false">synpod-2027-01-02</guid>
+      <itunes:duration>721</itunes:duration>
+    </item>
+    <item>
       <title>Briefing syndical — vendredi 1 janvier 2027</title>
       <description># Briefing matinal des actualités syndicales québécoises
 **Vendredi 1ᵉʳ janvier 2027**</description>
